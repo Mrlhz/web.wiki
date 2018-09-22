@@ -1,5 +1,5 @@
 ## Promise基本语法
-```
+`
 new Promise(
     function (resolve, reject) {
       resolve()
@@ -12,4 +12,4 @@ new Promise(
   }, function B() {
 
   })
-```
+`
